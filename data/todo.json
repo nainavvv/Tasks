@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "content": "Buy groceries"
+    },
+    {
+      "id": "2",
+      "content": "Call Alice"
+    },
+    {
+      "id": "3",
+      "content": "Finish project report"
+    },
+    {
+      "id": "4",
+      "content": "Play tennis"
+    }
+  ],
+  "notes": [
+    {
+      "id": "1",
+      "title": "Learn React",
+      "description": "Study the basics of React",
+      "details": "React is a JavaScript library for building user interfaces. It allows developers to create large web applications that can update and render efficiently in response to data changes."
+    },
+    {
+      "id": "2",
+      "title": "Build a To-Do App",
+      "description": "Create a simple To-Do application",
+      "details": "A To-Do app is a simple application that allows users to manage their tasks. It typically includes features such as adding, editing, and deleting tasks, as well as marking tasks as completed."
+    },
+    {
+      "id": "3",
+      "title": "Watch NestJS intro video",
+      "description": "Familiarize with NestJS framework",
+      "details": "NestJS is a progressive Node.js framework for building efficient, reliable and scalable server-side applications. It is built with and fully supports TypeScript."
+    }
+  ]
+}
